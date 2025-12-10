@@ -39,26 +39,6 @@ const Navbar: React.FC = () => {
           Features
         </a>
         <a
-          href="#community"
-          className="nav-link transition-colors"
-          onClick={e => {
-            e.preventDefault();
-            const el = document.getElementById('community');
-            if (el) el.scrollIntoView({ behavior: 'smooth' });
-          }}
-          style={{
-            color: '#313131',
-            fontFamily: 'Merriweather',
-            fontWeight: 400,
-            fontStyle: 'normal',
-            fontSize: '16px',
-            lineHeight: '100%',
-            letterSpacing: '0%'
-          }}
-        >
-          Community
-        </a>
-        <a
           href="https://form.typeform.com/to/CX0TVylI"
           target="_blank"
           rel="noopener noreferrer"
@@ -183,25 +163,6 @@ const Navbar: React.FC = () => {
             }}
           >
             Features
-          </a>
-          <a
-            href="#community"
-            onClick={e => {
-              e.preventDefault();
-              setMobileMenuOpen(false);
-              const el = document.getElementById('community');
-              if (el) el.scrollIntoView({ behavior: 'smooth' });
-            }}
-            style={{
-              color: '#313131',
-              fontFamily: 'Merriweather',
-              fontWeight: 400,
-              fontSize: '20px',
-              margin: '24px 0',
-              textDecoration: 'none',
-            }}
-          >
-            Community
           </a>
         </div>
       )}
